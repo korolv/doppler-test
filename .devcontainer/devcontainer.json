@@ -1,0 +1,24 @@
+{
+	"name": "Jupyter",
+	"build": {
+		"context": ".",
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"python.defaultInterpreterPath": "/usr/bin/python3"
+			},
+			"extensions": [
+				"ms-python.python",
+				"ms-toolsai.jupyter",
+				"ms-toolsai.datawrangler",
+				"anaer.git-user-profiles-config",
+				"mhutchie.git-graph",
+				"streetsidesoftware.code-spell-checker",
+				"streetsidesoftware.code-spell-checker-russian"
+			]
+		}
+	},
+	"remoteUser": "devel"
+}
